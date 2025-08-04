@@ -1,3 +1,5 @@
 .env
 log
 logs
+scripts/*.txt
+scripts/*.csv
